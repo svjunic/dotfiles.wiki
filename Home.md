@@ -1,1 +1,10 @@
-Welcome to the dotfiles wiki!
+# 追記予定メモ
+ctag入れたときに必要な指定？
+unite.vimのスニペット入れたときに必要な指定？
+
+# 追加予定メモ：
+jsのテンプレート
+phpのテンプレート
+htmlのテンプレート（これはzencoding.vimのhtml:5とかxtとかでいいかな？
+
+めもめも。
